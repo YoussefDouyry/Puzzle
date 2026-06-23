@@ -1,0 +1,2431 @@
+[
+  {
+    "id": 1,
+    "difficulty": "very_easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 2,
+    "difficulty": "very_easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 3,
+    "difficulty": "very_easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 4,
+    "difficulty": "very_easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 5,
+    "difficulty": "very_easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 6,
+    "difficulty": "very_easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 7,
+    "difficulty": "very_easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 8,
+    "difficulty": "very_easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 9,
+    "difficulty": "very_easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 10,
+    "difficulty": "very_easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 11,
+    "difficulty": "easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 12,
+    "difficulty": "easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 13,
+    "difficulty": "easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 14,
+    "difficulty": "easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 15,
+    "difficulty": "easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 16,
+    "difficulty": "easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 17,
+    "difficulty": "easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 18,
+    "difficulty": "easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 19,
+    "difficulty": "easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 20,
+    "difficulty": "easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 21,
+    "difficulty": "easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 22,
+    "difficulty": "easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 23,
+    "difficulty": "easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 24,
+    "difficulty": "easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 25,
+    "difficulty": "easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 26,
+    "difficulty": "easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 27,
+    "difficulty": "easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 28,
+    "difficulty": "easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 29,
+    "difficulty": "easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 30,
+    "difficulty": "easy",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 31,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 32,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 33,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 34,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 35,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 36,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 37,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 38,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 39,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 40,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 41,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 42,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 43,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 44,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 45,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 46,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 47,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 48,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 49,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 50,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 51,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 52,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 53,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 54,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 55,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 56,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 57,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 58,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 59,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 60,
+    "difficulty": "medium",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 61,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 62,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 63,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 64,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 65,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 66,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 67,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 68,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 69,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 70,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 71,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 72,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 73,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 74,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 75,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 76,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 77,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 78,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 79,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 80,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 81,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 82,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 83,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 84,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 85,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 86,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 87,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 88,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 89,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 90,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 91,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 92,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 93,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 94,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 95,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 96,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 97,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 98,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 99,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": 100,
+    "difficulty": "hard",
+    "capacity": 4,
+    "tubes": [
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  }
+]

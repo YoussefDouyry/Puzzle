@@ -1,0 +1,30 @@
+name: color_sort_puzzle_kids
+description: Color Sort Puzzle Kids - A fun color sorting puzzle game for families.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_mobile_ads: ^5.3.0
+  shared_preferences: ^2.3.5
+  provider: ^6.1.2
+  audioplayers: ^6.1.0
+  flutter_svg: ^2.0.17
+  lottie: ^3.3.1
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/levels/levels.json
+    - assets/sounds/
+    - assets/animations/
